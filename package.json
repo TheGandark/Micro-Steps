@@ -1,0 +1,14 @@
+{
+  "name": "target-kebiasaan-2027",
+  "version": "1.0.0",
+  "description": "Aplikasi Mobile Target & Kebiasaan 2027 (Grid 9x9)",
+  "scripts": {
+    "cap:init": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
